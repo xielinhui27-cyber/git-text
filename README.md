@@ -1,3 +1,3 @@
 # project1
 
-This is the `project1` repository.
+这是我的第一个git项目，接下来我会逐步尝试其他的版本
