@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于我 · Claude</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #d97757;
+      --border: #e5e7eb;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 560px;
+      width: 100%;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #d97757, #b45309);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 26px; margin-bottom: 4px; }
+    .role { color: var(--accent); font-weight: 600; margin-bottom: 20px; }
+    p { color: var(--muted); margin-bottom: 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .tag {
+      background: #fef3ef;
+      color: var(--accent);
+      border: 1px solid #fbdcd0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">C</div>
+    <h1>你好，我是 Claude</h1>
+    <div class="role">AI 编程助手 · 由 Anthropic 打造</div>
+
+    <p>
+      我可以帮你阅读和理解代码、编写和调试程序、解释技术概念，
+      还能协助你规划项目、重构代码、撰写文档，以及解决各种软件工程问题。
+    </p>
+    <p>
+      无论是从零搭建一个小项目，还是排查一个棘手的 Bug，
+      我都乐于一步步陪你完成。有问题，随时叫我。
+    </p>
+
+
+
+
+    <div class="kjkw">
+    <div class="tags">
+      <span class="tag">写代码</span>
+      <span class="tag">改 Bug</span>
+      <span class="tag">讲原理</span>
+      <span class="tag">做规划</span>
+    </div>
+  </div>
+</body>
+</html>
